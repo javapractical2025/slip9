@@ -1,0 +1,39 @@
+Slip 9-Define a “Clock” class that does the following ;
+a. Accept Hours, Minutes and Seconds
+b. Check the validity of numbers
+c. Set the time to AM/PM mode
+Use the necessary constructors and methods to do the above task
+package MathPackage;
+
+import java.util.Scanner;
+
+public class Slip9
+{
+
+public static void main(String[] args)
+{
+
+Scanner sc=new Scanner(System.in);
+System.out.println(&quot;Enter Hours,Minutes,Seconds&quot;);
+int h=sc.nextInt();
+
+int m=sc.nextInt();
+int s=sc.nextInt();
+if(h&lt;=24 &amp;&amp; m&lt;=60 &amp;&amp; s&lt;=60)
+{
+System.out.println(&quot; Time is Valid&quot;);
+if(h&lt;=11 &amp;&amp; m&lt;=59 &amp;&amp; s&lt;=59)
+{
+System.out.println(h+&quot;:&quot;+m+&quot;:&quot;+s+&quot;am&quot;);
+}
+else
+{
+System.out.println(h+&quot;:&quot;+m+&quot;:&quot;+s+&quot;pm&quot;);
+}
+}
+else
+{
+System.out.println(&quot;Invalid&quot;);
+}
+}
+}
